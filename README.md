@@ -22,6 +22,7 @@ jobs:
     with:
       image_name: registry.appouse.services/<proje-adi>
       coolify_app_uuid: <coolify-uygulama-uuid>
+      coolify_url: http://<coolify-sunucu>:8000  # Coolify API adresi
       dockerfile: <Dockerfile yolu>              # varsayılan: Dockerfile
     secrets:
       REGISTRY_USERNAME: ${{ secrets.REGISTRY_USERNAME }}

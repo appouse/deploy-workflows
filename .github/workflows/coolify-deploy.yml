@@ -8,6 +8,7 @@ name: Coolify Docker Deploy (reusable)
 #       with:
 #         image_name: registry.appouse.services/<proje-adi>
 #         coolify_app_uuid: <coolify uygulama uuid>
+#         coolify_url: http://<coolify-sunucu>:8000
 #         dockerfile: <Dockerfile yolu>          # opsiyonel, varsayılan: Dockerfile
 #       secrets:
 #         REGISTRY_USERNAME: ${{ secrets.REGISTRY_USERNAME }}
@@ -43,10 +44,9 @@ on:
         type: string
         default: registry.appouse.services
       coolify_url:
-        description: "Coolify API adresi"
-        required: false
+        description: "Coolify API adresi (çağıran repo verir, örn. http://<sunucu>:8000)"
+        required: true
         type: string
-        default: "http://193.17.4.65:8000"
     secrets:
       REGISTRY_USERNAME:
         required: true
